@@ -682,6 +682,14 @@ Merging to `master` then opens a "version packages" PR that bumps the version, `
 
 Language pack contributions are especially welcome — German (Personalausweis, Steuer-ID), French (NIR, SIRET), Spanish (DNI/NIE) and others would significantly expand the tool's usefulness.
 
+## About the author
+
+Built by **Adrian Wołczuk**, a Staff Product Engineer with 15+ years of experience working for Apple, CGI, KPMG, and Acxiom.
+
+Based in Warsaw, I’m open to remote **Staff Engineer** and **Founding Engineer** roles with teams in Europe and the US.
+
+[Portfolio](https://wolczuk.pl/en) · [LinkedIn](https://www.linkedin.com/in/adrianwolczuk/) · [GitHub](https://github.com/woladi)
+
 ## License
 
 MIT — Adrian Wolczuk
